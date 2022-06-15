@@ -7,7 +7,7 @@ Bem vindo à página Wiki do **repositório Teste!**
 - Grupo de discussão entre os franqueados da rede
 
 **2. Detalhes e fases de implementação**
-- [ ] Levantamento de requisitos conforme escopo do cliente
+- [x ] Levantamento de requisitos conforme escopo do cliente
 - [ ] Estruturação das informações levntantadas e apresentação inicial de requisitos
 
 
