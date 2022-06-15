@@ -8,6 +8,6 @@ Bem vindo à página Wiki do **repositório Teste!**
 
 **2. Detalhes e fases de implementação**
 [x]Levantamento de requisitos conforme escopo do cliente
-[] Estruturação das informações levntantadas e apresentação inicial de requisitos
+[ ] Estruturação das informações levntantadas e apresentação inicial de requisitos
 
 
